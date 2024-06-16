@@ -1,4 +1,3 @@
-## Benchmarks
 * [Scanner benchmarks](src/test/scala/better/files/benchmarks/Scanners.scala):
 ```shell
 > sbt "testOnly better.files.benchmarks.*"
