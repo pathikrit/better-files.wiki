@@ -47,27 +47,7 @@ def run(inputDir: File, outputDir: File, n: Int) = {
   - [ScalaDays Berlin 2016][scalaDaysBerlin2016Event] ([video][scalaDaysBerlin2016Video], [slides][scalaDaysBerlin2016Slides])
   - [Scalæ by the Bay 2016][scalæByTheBay2016Event] ([video][scalæByTheBay2016Video], [slides][scalæByTheBay2016Slides])
 
-## Tutorial
-  0. [Installation](#installation)
-  0. [Instantiation](#instantiation)
-  0. [Simple I/O](#file-readwrite)
-  0. [Resource APIs](#resource-apis)
-  0. [Streams](#streams)
-  0. [Encodings](#encodings)
-  0. [Java serialization utils](#java-serialization-utils)
-  0. [Java compatibility](#java-interoperability)
-  0. [Globbing](#globbing)
-  0. [File system operations](#file-system-operations)
-  0. [Checksums](#checksums)
-  0. [Temporary files](#temporary-files)
-  0. [UNIX DSL](#unix-dsl)
-  0. [File attributes](#file-attributes)
-  0. [File comparison](#file-comparison)
-  0. [Zip/GZip](#zip-apis)
-  0. [Automatic Resource Management](#lightweight-arm)
-  0. [Scanner](#scanner)
-  0. [File Monitoring](#file-monitoring)
-  0. [Reactive File Watcher](#akka-file-watcher)
+---
 
 [licenseImg]: https://img.shields.io/github/license/pathikrit/better-files.svg
 [licenseImg2]: https://img.shields.io/:license-mit-blue.svg
