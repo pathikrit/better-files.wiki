@@ -1,4 +1,8 @@
-## Scanner benchmarks [(Peek)](src/test/scala/better/files/benchmarks/Scanners.scala)
+## Scanner benchmarks
+**Source:** [Scanners.scala](src/test/scala/better/files/benchmarks/Scanners.scala)
+
+
+**Benchmark results:**
 ```shell
 > sbt "testOnly better.files.benchmarks.*"
 JavaScanner              : 2191 ms
