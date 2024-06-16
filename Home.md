@@ -5,9 +5,6 @@
 
 Consult [the changelog](CHANGES.md) if you are upgrading your library.
 
-### Questions? [![Gitter][gitterImg]][gitterLink] [![Average time to resolve an issue][isItMaintainedImg]][isItMaintainedLink]
-Ask in our gitter channel or [file an issue with the question tag](https://github.com/pathikrit/better-files/labels/question)
-
 ## Motivation
 Imagine you have to write the following method:
 1) List all `.csv` files in a directory by increasing order of file size
@@ -48,7 +45,8 @@ def run(inputDir: File, outputDir: File, n: Int) = {
   - [ScalaDays Berlin 2016][scalaDaysBerlin2016Event] ([video][scalaDaysBerlin2016Video], [slides][scalaDaysBerlin2016Slides])
   - [Scalæ by the Bay 2016][scalæByTheBay2016Event] ([video][scalæByTheBay2016Video], [slides][scalæByTheBay2016Slides])
 
----
+## Questions? [![Gitter][gitterImg]][gitterLink] [![Average time to resolve an issue][isItMaintainedImg]][isItMaintainedLink]
+Ask in our gitter channel or [file an issue with the question tag](https://github.com/pathikrit/better-files/labels/question)
 
 [licenseImg]: https://img.shields.io/github/license/pathikrit/better-files.svg
 [licenseImg2]: https://img.shields.io/:license-mit-blue.svg
