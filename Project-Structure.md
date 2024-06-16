@@ -1,1 +1,1 @@
-Structure of the projects goes here.
+Structure of the project goes here.
