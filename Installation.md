@@ -13,7 +13,7 @@ object moduleName extends ScalaModule {
   )
 }
 ```
-## Latest Version:
+## Latest Version
 
 | Scala      | Scaladoc                                 | [Maven Releases][mavenLink]        | Sonatype Snapshots                       |
 | :---:      | :---:                                    | :---:                              | :---:                                    |
