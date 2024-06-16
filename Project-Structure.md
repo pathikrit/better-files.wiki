@@ -1,0 +1,1 @@
+Structure of the projects goes here.
